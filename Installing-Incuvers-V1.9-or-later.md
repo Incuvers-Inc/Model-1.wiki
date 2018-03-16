@@ -4,7 +4,7 @@ The downside is that installing this version of the firmware on the incubator is
 
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_19.jpg)
 
-1. Obtain the IncuversHardwareDefinitionWriter sketch from the Support part of the Arduino Sketches source tree.
+1. Obtain the IncuversHardwareDefinitionWriter sketch from the [Support](https://github.com/Incuvers-Inc/Model-1/tree/master/Arduino%20Sketches/Support) part of the Arduino Sketches source tree.
 1. Open the IncuversHardwareDefinitionWriter sketch in the Arduino IDE and edit the relevant section starting around line 80.  In the following example, we have installed an O2 sensor using pins 10 and 9 on the incubator with the serial number 99.
 
 >      // Hardware serial number
@@ -28,6 +28,6 @@ The downside is that installing this version of the firmware on the incubator is
 
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UI.jpg)
 
-5. Once the save has been completed, you will be prompted to install the Incuvers firmware, in order to do so please download the latest firmware (1.9 at the time of writing) from the Main part of the Arduino Sketches source tree and upload it to the incubator.
+5. Once the save has been completed, you will be prompted to install the Incuvers firmware, in order to do so please download the latest firmware (1.9 at the time of writing) from the [Main](https://github.com/Incuvers-Inc/Model-1/tree/master/Arduino%20Sketches/Main) part of the Arduino Sketches source tree and upload it to the incubator.
 
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UIPost.jpg)

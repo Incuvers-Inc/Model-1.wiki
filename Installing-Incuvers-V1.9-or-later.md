@@ -21,8 +21,13 @@ The downside is that installing this version of the firmware on the incubator is
 >      ...
 
 3. Connect your incubator to your computer with a USB cable and upload the sketch to the incubator.
+
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_HeatGun.jpg)
+
 1. When the incubator starts up, it will detect the temperature sensors present and randomly assign them to the door and chamber slots.  Open the door on the incubator and aim a hot air gun inside.  Verify that one of the temperatures displayed increases.  If the incorrect temperature is displayed as increasing press the 'Swp' or upper button.  When the indicated chamber temperature increases with the application of the heat gun, press the 'Sav' or lower button.
+
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UI.jpg)
+
 1. Once the save has been completed, you will be prompted to install the Incuvers firmware, in order to do so please download the latest firmware (1.9 at the time of writing) from the Main part of the Arduino Sketches source tree and upload it to the incubator.
+
 ![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UIPost.jpg)

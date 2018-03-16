@@ -2,6 +2,8 @@ A big part of the changes in the Incuvers software version 1.9 is that a lot of 
 
 The downside is that installing this version of the firmware on the incubator is slightly more involved however this guide will give you the step-by-step instructions on how to do so.  This process will need to be performed any time there are changes to your incubator hardware such as the addition or removal of a sensor, the replacement of a sensor, etc.  This process will already be performed on all hardware purchased from Incuvers.
 
+![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_19.jpg)
+
 1. Obtain the IncuversHardwareDefinitionWriter sketch from the Support part of the Arduino Sketches source tree.
 1. Open the IncuversHardwareDefinitionWriter sketch in the Arduino IDE and edit the relevant section starting around line 80.  In the following example, we have installed an O2 sensor using pins 10 and 9 on the incubator with the serial number 99.
 
@@ -19,5 +21,8 @@ The downside is that installing this version of the firmware on the incubator is
 >      ...
 
 3. Connect your incubator to your computer with a USB cable and upload the sketch to the incubator.
+![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_HeatGun.jpg)
 1. When the incubator starts up, it will detect the temperature sensors present and randomly assign them to the door and chamber slots.  Open the door on the incubator and aim a hot air gun inside.  Verify that one of the temperatures displayed increases.  If the incorrect temperature is displayed as increasing press the 'Swp' or upper button.  When the indicated chamber temperature increases with the application of the heat gun, press the 'Sav' or lower button.
+![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UI.jpg)
 1. Once the save has been completed, you will be prompted to install the Incuvers firmware, in order to do so please download the latest firmware (1.9 at the time of writing) from the Main part of the Arduino Sketches source tree and upload it to the incubator.
+![](http://glendenwood.net/.Incuvers/Media/IncuversFlashing_UIPost.jpg)

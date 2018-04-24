@@ -4,6 +4,7 @@ Setup information
 * [[Installing Incuvers V1.9 or later]]
 
 Development information
+* [[Uploading code using the Arduino IDE]]
 * [[A guide for the code in Incuvers V1.9]]
 
 

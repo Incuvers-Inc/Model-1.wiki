@@ -4,5 +4,5 @@ If you wish to hack your incubator or upgrade it to the latest firmware, you'll 
 
 1. Enter the Filter "OneWire" and install "MAX31850 DallasTemp by Adafruit" version 1.0.0 and "MAX31850 OneWire by Adafruit" version 1.0.1
 
-1. Enter the Filter "LiquidTWI2" and install "arduino-display-lcdkeypad by dieter.niklaus@gmx.net" version 4.0.2
+1. Enter the Filter "LiquidTWI2" and install "arduino-display-lcdkeypad by dieter.niklaus..." version 4.0.2
 

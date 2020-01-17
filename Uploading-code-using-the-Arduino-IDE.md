@@ -1,4 +1,6 @@
-If you wish to hack your incubator or upgrade it to the latest firmware, you'll need to be able to upload to the Atmega328 chip built into your incubator. In order to do this, we suggest using the Arduino IDE though you'll need to add a few libraries in order to successfully check/upload the Incuvers firmware.
+If you wish to hack your incubator or upgrade it to the latest firmware, you'll need to be able to upload to the ATmega2560 chip built into your incubator. In order to do this using the Arduino IDE, 
+select the **Board** to `Arduino/Genuino Mega or Mega 2560` and **Processor** to `ATmega2560 (mega 2560)` under Tools .
+We suggest using the Arduino IDE though you'll need to add a few libraries in order to successfully check/upload the Incuvers firmware.
 
 1. In the Arduino IDE click on the Sketch menu, Include Library item, and Manage Libraries...
 
